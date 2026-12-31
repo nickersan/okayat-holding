@@ -3,81 +3,79 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>OKAY AT — coming soon</title>
-<meta name="description" content="OKAY AT: meet up with people at the spots where you play. Coming soon.">
-<meta property="og:title" content="OKAY AT — coming soon">
-<meta property="og:description" content="Meet-up. Play. Share. Find your people at the spots where you play.">
+<title>OKAY AT: find people to play with, at the places you play</title>
+<meta name="description" content="OKAY AT is a social app for hobbies you do in person. Follow your local spots, join sessions and clubs, and share how it went.">
+<meta property="og:title" content="OKAY AT: find people to play with, at the places you play">
+<meta property="og:description" content="OKAY AT is a social app for hobbies you do in person. Follow your local spots, join sessions and clubs, and share how it went.">
 <meta property="og:image" content="https://okayat.com/logo.png">
 <meta property="og:url" content="https://okayat.com/">
+<link rel="canonical" href="https://okayat.com/">
 <link rel="icon" href="favicon.png">
-<style>
-  :root {
-    --teal: #00C49F; --teal-dark: #00866D; --coral: #FF6B6B; --amber: #FFB800;
-    --base: #F4F6F8; --navy: #1A2238; --muted: #4A5568; --line: #E2E8F0;
-  }
-  * { box-sizing: border-box; }
-  html, body { margin: 0; }
-  body {
-    min-height: 100vh; display: flex; flex-direction: column;
-    background: var(--base); color: var(--navy);
-    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    line-height: 1.5;
-  }
-  main {
-    flex: 1; display: flex; flex-direction: column; align-items: center;
-    justify-content: center; text-align: center; padding: 48px 24px 32px;
-  }
-  .logo { width: min(240px, 60vw); height: auto; }
-  .soon {
-    display: inline-block; margin-top: 28px; padding: 4px 14px;
-    border-radius: 999px; background: var(--amber); color: var(--navy);
-    font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
-  }
-  h1 { font-size: clamp(1.6rem, 4vw, 2.2rem); margin: 16px 0 8px; max-width: 22ch; }
-  .lede { font-size: 1.1rem; color: var(--muted); max-width: 46ch; margin: 0 0 36px; }
-  .pillars {
-    display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px;
-    width: 100%; max-width: 760px;
-  }
-  .pillar {
-    background: #fff; border: 1px solid var(--line); border-radius: 14px;
-    padding: 20px 18px; text-align: left;
-  }
-  .pillar h2 { font-size: 1.05rem; margin: 0 0 6px; display: flex; align-items: center; gap: 8px; }
-  .pillar h2::before { content: ""; width: 10px; height: 10px; border-radius: 50%; background: var(--dot); }
-  .pillar p { margin: 0; color: var(--muted); font-size: 0.95rem; }
-  footer { text-align: center; padding: 20px; font-size: 0.85rem; color: var(--muted); }
-  footer p { margin: 4px 0; }
-  footer a { color: inherit; }
-  @media (max-width: 640px) { .pillars { grid-template-columns: 1fr; } }
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-  <img class="logo" src="logo.png" alt="OKAY AT — Meet-up. Play. Share.">
-  <span class="soon">Coming soon</span>
-  <h1>Find your people at the spots where you play.</h1>
-  <p class="lede">Whatever you're okay at — climbing, five-a-side, chess, open-water swimming — OKAY AT brings together the people who do it, at the places they do it.</p>
-  <section class="pillars" aria-label="What's coming">
-    <div class="pillar" style="--dot: var(--teal)">
-      <h2>Meet-up</h2>
-      <p>Follow your local spots, join clubs, and see who's going and when.</p>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="favicon.png" alt="">OKAY AT</a>
+    <nav aria-label="Main">
+      <a href="./" aria-current="page">Home</a>
+      <a href="how-it-works.html">How it works</a>
+      <a href="safety.html">Safety</a>
+      <a href="about.html">About</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+<section class="hero">
+  <div class="wrap">
+    <div class="say">
+      <h1>Find your people at the spots where you play</h1>
+      <p>Climbing, five-a-side, chess, open-water swimming: whatever you’re okay at, OKAY AT brings together the people who do it, at the places they do it.</p>
+      <p class="invite">We’re opening to a small group of invited people first.</p>
+      <a class="button" href="how-it-works.html">See how it works</a>
     </div>
-    <div class="pillar" style="--dot: var(--coral)">
-      <h2>Play</h2>
-      <p>Join a session, or start one and let your friends know.</p>
+    <div class="phones">
+      <div class="phone"><img src="screens/sessions.webp" width="580" height="1130" alt="The Sessions screen, listing a bouldering session, a morning swim and a chess night, each with its time and how many are going"></div>
+      <div class="phone"><img src="screens/spots.webp" width="580" height="1130" alt="The Spots screen, listing a skatepark, a climbing centre and a lake, each with its hobbies and followers"></div>
     </div>
-    <div class="pillar" style="--dot: var(--amber)">
-      <h2>Share</h2>
-      <p>Post photos and videos, and keep the conversation going.</p>
+  </div>
+</section>
+<section class="band">
+  <div class="wrap">
+    <h2>Built around places, not profiles</h2>
+    <div class="cols">
+      <div><h3>Spots</h3><p>A skatepark, a climbing wall, a lake, a table in the park. Follow the ones you use and hear what’s happening there.</p></div>
+      <div><h3>Sessions</h3><p>A time to turn up. See who’s going and how many spaces are left, or start your own and say who it’s for.</p></div>
+      <div><h3>Clubs</h3><p>A home for the group that meets every week, with its own members and its own sessions, public or private.</p></div>
+      <div><h3>Posts</h3><p>Photos, videos and conversation, kept with the spot or session they’re about.</p></div>
     </div>
-  </section>
+    <p class="note">The app screens above show example places and people.</p>
+  </div>
+</section>
+<section class="dark band">
+  <div class="wrap">
+    <h2>You don’t have to be good at it</h2>
+    <p>Okay is enough. OKAY AT is for turning up, whether it’s your first time or your thousandth.</p>
+    <p><a href="about.html">More about OKAY AT</a></p>
+  </div>
+</section>
 </main>
 <footer>
-  <p>OKAY AT is opening to a small group of invited people first. We only email people who sign in or ask to hear from us.</p>
-  <p>OKAY AT is run by OKAYAT LTD · Contact: <a href="mailto:hello@okayat.com">hello@okayat.com</a></p>
-  <p>OKAYAT LTD is registered in England and Wales, company number 17617585. Registered office: 128 City Road, London, EC1V 2NX, United Kingdom</p>
-  <p>© 2026 OKAYAT LTD · On the web, Android and iPhone soon</p>
+  <div class="wrap">
+    <nav aria-label="Footer">
+      <a href="./">Home</a>
+      <a href="how-it-works.html">How it works</a>
+      <a href="safety.html">Safety</a>
+      <a href="about.html">About</a>
+      <a href="support.html">Support</a>
+    </nav>
+    <p>OKAY AT is run by OKAYAT LTD · Contact: <a href="mailto:hello@okayat.com">hello@okayat.com</a></p>
+    <p>OKAYAT LTD is registered in England and Wales, company number 17617585. Registered office: 128 City Road, London, EC1V 2NX, United Kingdom</p>
+    <p>We only email people who sign in or ask to hear from us.</p>
+    <p>© 2026 OKAYAT LTD</p>
+  </div>
 </footer>
 </body>
 </html>
